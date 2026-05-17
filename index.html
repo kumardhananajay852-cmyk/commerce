@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ShopVerse — Home</title>
+  <link rel="stylesheet" href="index.css">
+  
+</head>
+<body>
+  <header class="site-header">
+    <motion-div class="container header-inner">
+      <a href="/index.html" class="logo">Shop<span>Verse</span></a>
+      <nav>
+        <ul class="nav-links">
+          <li><a href="/index.html" class="active">Shop</a></li>
+          <li><a href="/cart.html">Cart <span id="cart-count" class="cart-badge hidden">0</span></a></li>
+          <li id="user-nav"></li>
+        </ul>
+      </nav>
+    </motion-div>
+  </header>
+
+  <main class="container">
+    <section class="hero">
+      <h1>Discover Amazing Products</h1>
+      <p>Browse our catalog, add to cart, and checkout securely with Stripe.</p>
+    </section>
+
+    <div class="toolbar">
+      <div class="search-box">
+        <input type="search" id="search-input" placeholder="Search products..." autocomplete="off">
+      </div>
+      <select id="category-filter" class="filter-select">
+        <option value="all">All Categories</option>
+      </select>
+    </motion-div>
+
+    <div id="alert-box"></div>
+    <div id="products-container" class="product-grid">
+      <p class="loading">Loading products...</p>
+    </motion-div>
+  </main>
+
+  <script src="./js/api.js"></script>
+  <script src="./js/shop.js"></script>
+</body>
+</html>

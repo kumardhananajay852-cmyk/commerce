@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Cart — ShopVerse</title>
+  <link rel="stylesheet" href="./css/index.css">
+</head>
+<body>
+  <header class="site-header">
+    <motion-div class="container header-inner">
+      <a href="/index.html" class="logo">Shop<span>Verse</span></a>
+      <nav>
+        <ul class="nav-links">
+          <li><a href="/index.html">Shop</a></li>
+          <li><a href="/cart.html" class="active">Cart <span id="cart-count" class="cart-badge hidden">0</span></a></li>
+          <li id="user-nav"></li>
+        </ul>
+      </nav>
+    </motion-div>
+  </header>
+
+  <main class="container">
+    <div class="page-title"><h1>Your Cart</h1></div>
+    <motion-div id="alert-box"></motion-div>
+
+    <div class="cart-layout">
+      <div id="cart-items">
+        <p class="loading">Loading cart...</p>
+      </div>
+      <aside class="cart-summary hidden" id="cart-summary">
+        <h2>Order Summary</h2>
+        <div class="summary-row"><span>Subtotal</span><span id="subtotal">$0.00</span></div>
+        <div class="summary-row"><span>Shipping</span><span>Free</span></div>
+        <div class="summary-row total"><span>Total</span><span id="total">$0.00</span></div>
+        <button id="checkout-btn" class="btn btn-primary btn-block" style="margin-top: 1rem;">Proceed to Checkout</button>
+        <button id="demo-checkout-btn" class="btn btn-outline btn-block" style="margin-top: 0.5rem;">Demo Checkout (no Stripe)</button>
+      </aside>
+    </motion-div>
+  </main>
+
+  <script src="https://js.stripe.com/v3/"></script>
+  <script src="/js/api.js"></script>
+  <script src="/js/cart.js"></script>
+</body>
+</html>
